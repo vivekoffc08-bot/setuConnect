@@ -1,0 +1,28 @@
+## Core LiveKit
+livekit
+livekit-agents
+livekit-api
+
+# AI Providers
+livekit-plugins-openai
+livekit-plugins-deepgram
+livekit-plugins-sarvam
+livekit-plugins-silero
+livekit-plugins-anthropic
+livekit-plugins-elevenlabs
+livekit-plugins-cartesia    
+
+# API Layer
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Utilities
+python-dotenv
+httpx
+loguru
+
+# Testing
+pytest
+pytest-asyncio
